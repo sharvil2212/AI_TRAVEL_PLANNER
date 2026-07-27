@@ -44,22 +44,31 @@ The algorithm calculates the Euclidean Distance between hotels and recommends th
 ## 📂 Project Structure
 
 ```
-AI_Travel_Planner/
+AI_TRAVEL_PLANNER
 │
-├── dataset/
-│   ├── hotels.csv
-│   └── attractions.csv
+├── __pycache__
 │
-├── train_model.py
-├── recommender.py
+├── dataset
+│   ├── attractions.csv
+│   └── hotels.csv
+│
+├── static
+│   └── style.css
+│
+├── templates
+│   ├── index.html
+│   └── result.html
+│
+├── .gitignore
+├── app.py
 ├── graph.py
-├── nodes.py
-├── state.py
-├── main.py
 ├── hotel_model.pkl
+├── nodes.py
+├── recommender.py
+├── state.py
+├── train_model.py
 ├── requirements.txt
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
 ---

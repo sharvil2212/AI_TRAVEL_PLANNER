@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>AI Travel Planner</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>✈️ AI Travel Planner</h1>
+
+<form action="/plan" method="POST">
+
+<label>Destination</label>
+
+<input
+type="text"
+name="destination"
+required>
+
+<label>Days</label>
+
+<input
+type="number"
+name="days"
+required>
+
+<label>Budget</label>
+
+<input
+type="number"
+name="budget"
+required>
+
+<label>Travellers</label>
+
+<input
+type="number"
+name="travellers"
+required>
+
+<button type="submit">
+
+Plan My Trip
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

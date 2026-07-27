@@ -14,7 +14,7 @@ builder.add_node("budget", budget_node)
 
 builder.set_entry_point("planner")
 
-builder.add_edge("planner", "hotel")
+builder.add_edge("planner", "hotel") 
 builder.add_edge("hotel", "budget")
 builder.add_edge("budget", END)
 

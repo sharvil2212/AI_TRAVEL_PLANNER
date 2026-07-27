@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Travel Result</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>✈️ AI Travel Planner</h1>
+
+<h2>🗺️ Itinerary</h2>
+
+<pre>{{ itinerary }}</pre>
+
+<h2>🏨 Hotel Recommendation</h2>
+
+<pre>{{ hotels }}</pre>
+
+<h2>💰 Budget Breakdown</h2>
+
+<pre>{{ budget }}</pre>
+
+<br>
+
+<a href="/">Plan Another Trip</a>
+
+</div>
+
+</body>
+
+</html>
