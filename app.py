@@ -34,9 +34,9 @@ def plan():
 
     return render_template(
         "result.html",
-        itinerary=result["🗺️ itinerary"],
-        hotels=result["🏨 hotels"],
-        budget=result["💰 total_budget"]
+        itinerary=result["itinerary"],
+        hotels=result["hotels"],
+        budget=result["total_budget"]
     )
 
 
