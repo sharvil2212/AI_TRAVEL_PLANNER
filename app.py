@@ -12,13 +12,13 @@ def home():
 @app.route("/plan", methods=["POST"])
 def plan():
 
-    destination = request.form["🌍 destination"]
+    destination = request.form["destination"]
 
-    days = int(request.form["📅 days"])
+    days = int(request.form["days"])
 
-    budget = int(request.form["💰 budget"])
+    budget = int(request.form["budget"])
 
-    travellers = int(request.form["👥 travellers"])
+    travellers = int(request.form["travellers"])
 
     state = {
         "destination": destination,
