@@ -2,37 +2,63 @@
 
 ## 📌 Project Overview
 
-AI Travel Planner is a dataset-based Machine Learning project that recommends hotels and generates travel itineraries based on the user's destination, budget, number of days, and number of travellers.
+AI Travel Planner is a web-based Machine Learning application developed using **Python**, **Flask**, and the **K-Nearest Neighbors (KNN)** algorithm.
 
-Unlike API-based travel planners, this project works completely offline using a dataset and the K-Nearest Neighbors (KNN) algorithm.
+The application recommends suitable hotels and generates a personalized travel itinerary based on the user's:
+
+- 🌍 Destination
+- 📅 Number of Days
+- 👥 Number of Travellers
+- 💰 Budget
+
+The project works completely offline using custom datasets and does not require any external travel APIs.
 
 ---
 
-## 🎯 Objectives
+# 🎯 Objectives
 
-- Recommend the best hotels based on budget.
+- Recommend hotels based on destination and budget.
 - Generate a day-wise travel itinerary.
-- Calculate budget distribution.
-- Demonstrate the use of Machine Learning without any API.
+- Calculate budget allocation for the trip.
+- Demonstrate the use of Machine Learning in a real-world travel planning application.
+- Provide a simple and user-friendly web interface using Flask.
 
 ---
 
-## 🤖 AI/ML Algorithm Used
+# 🤖 Machine Learning Algorithm
 
-### K-Nearest Neighbors (KNN)
+## K-Nearest Neighbors (KNN)
 
-KNN is used to recommend the most suitable hotels by comparing:
+The project uses the **K-Nearest Neighbors (KNN)** algorithm to recommend hotels.
+
+The recommendation is based on two hotel features:
 
 - Hotel Price
 - Hotel Rating
 
-The algorithm calculates the Euclidean Distance between hotels and recommends the nearest matching hotels.
+The algorithm calculates the **Euclidean Distance** between hotels and suggests the nearest matching hotels according to the user's budget.
 
 ---
 
-## 🛠️ Technologies Used
+# 🌐 Features
+
+- ✈️ AI-based Travel Planning
+- 🏨 Hotel Recommendation
+- 🗺️ Day-wise Itinerary
+- 💰 Budget Breakdown
+- 👥 Traveller-based Budget Calculation
+- 📍 Destination-based Recommendations
+- 📊 Offline Dataset-based System
+- 💻 Flask Web Interface
+
+---
+
+# 🛠 Technologies Used
 
 - Python
+- Flask
+- HTML5
+- CSS3
 - Pandas
 - NumPy
 - Scikit-Learn
@@ -41,7 +67,7 @@ The algorithm calculates the Euclidean Distance between hotels and recommends th
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
 ```
 AI_TRAVEL_PLANNER
@@ -53,6 +79,8 @@ AI_TRAVEL_PLANNER
 │   └── hotels.csv
 │
 ├── static
+│   ├── images
+│   │   └── travel.png
 │   └── style.css
 │
 ├── templates
@@ -73,9 +101,9 @@ AI_TRAVEL_PLANNER
 
 ---
 
-## 📊 Dataset
+# 📊 Dataset
 
-### Hotels Dataset
+## Hotels Dataset
 
 Contains:
 
@@ -86,30 +114,20 @@ Contains:
 - Address
 - Nearby Attractions
 
-### Attractions Dataset
+## Attractions Dataset
 
 Contains:
 
 - City
 - Tourist Places
 
+The datasets are stored locally in CSV format.
+
 ---
 
-## ⚙️ Installation
+# ⚙️ Installation
 
-Clone the repository.
-
-```bash
-git clone https://github.com/sharvil2212/AI_TRAVEL_PLANNER.git
-```
-
-Go inside the project folder.
-
-```bash
-cd AI_TRAVEL_PLANNER
-```
-
-Install dependencies.
+Install the required Python libraries:
 
 ```bash
 pip install -r requirements.txt
@@ -117,7 +135,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Train the Model
+# ▶️ Train the Model
 
 Run:
 
@@ -133,63 +151,56 @@ hotel_model.pkl
 
 ---
 
-## ▶️ Run the Project
+# ▶️ Run the Application
+
+Start the Flask server:
 
 ```bash
-python main.py
+python app.py
+```
+
+Open your browser and visit:
+
+```
+http://127.0.0.1:5000
 ```
 
 ---
 
-## 💻 Sample Input
+# 💻 User Input
 
-```
-Destination : Goa
-Days : 3
-Budget : 15000
-Travellers : 2
-```
+The user enters:
 
----
-
-## 📋 Sample Output
-
-```
-==================================================
-✈️ AI TRAVEL PLANNER
-==================================================
-
-🗺️ ITINERARY
-
-Day 1
-Visit Baga Beach
-Visit Fort Aguada
-
---------------------------------------------------
-
-🏨 HOTEL RECOMMENDATIONS
-
-Hotel Green Leaf ⭐⭐⭐⭐
-
-₹1200
-
---------------------------------------------------
-
-💰 BUDGET
-
-Hotel Cost : ₹6000
-Food Cost : ₹4500
-Transport : ₹2250
-Shopping : ₹1500
-Emergency : ₹750
-```
+- 🌍 Destination
+- 📅 Number of Days
+- 👥 Number of Travellers
+- 💰 Budget
 
 ---
 
-## 🧠 Machine Learning Workflow
+# 📋 Output
+
+The application displays:
+
+- 🏨 Recommended Hotels
+- ⭐ Hotel Ratings
+- 📍 Hotel Address
+- 🎯 Nearby Attractions
+- 🗺️ Day-wise Travel Itinerary
+- 💰 Budget Breakdown
+
+---
+
+# 🧠 Machine Learning Workflow
 
 ```
 User Input
+      │
+      ▼
+Destination
+Days
+Travellers
+Budget
       │
       ▼
 Hotel Dataset
@@ -202,24 +213,49 @@ Feature Selection
 KNN Algorithm
       │
       ▼
-Nearest Hotels
+Nearest Matching Hotels
       │
       ▼
 Hotel Recommendation
+      │
+      ▼
+Travel Itinerary
+      │
+      ▼
+Budget Breakdown
 ```
 
 ---
 
-## 📈 Machine Learning Features
+# 📈 Machine Learning Concepts Used
 
 - K-Nearest Neighbors (KNN)
 - Euclidean Distance
-- Dataset-Based Recommendation
-- Budget-Based Filtering
-- City-Based Filtering
+- Dataset-based Recommendation System
+- Budget Filtering
+- Destination Filtering
+- Feature Selection
 
 ---
 
-## 📜 License
+# 🚀 Future Enhancements
 
-This project is developed for educational purposes.
+- Google Maps Integration
+- Weather Forecast
+- Online Hotel Booking
+- AI Chat Assistant
+- User Login System
+- PDF Trip Report
+- Voice-based Travel Planning
+
+---
+
+# 🎓 Academic Purpose
+
+This project was developed as a **Diploma Computer Science (3rd Year)** Machine Learning mini project to demonstrate the practical implementation of Artificial Intelligence and Machine Learning concepts using Python and Flask.
+
+---
+
+# 📜 License
+
+This project is developed for educational purposes only.
