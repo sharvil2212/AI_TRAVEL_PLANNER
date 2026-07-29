@@ -11,6 +11,10 @@
 
 <body>
 
+    <a href="{{ url_for('home') }}" class="back-btn">
+    🏠 Home
+</a>
+
 <div class="container">
 
 <h1>✈️ AI Travel Planner</h1>
@@ -29,7 +33,7 @@
 
 <br>
 
-<a href="/">Plan Another Trip</a>
+<a href="{{ url_for('planner') }}">Plan Another Trip</a>
 
 </div>
 

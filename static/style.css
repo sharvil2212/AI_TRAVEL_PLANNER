@@ -120,3 +120,185 @@ button:hover{
     background:#0D47A1;
 
 }
+.hero
+{
+    height:100vh;
+
+    background-image:url("images/travel.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+
+
+.overlay
+{
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,0.60);
+
+    padding:50px;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+
+
+.overlay h1
+{
+
+    color:#1565C0;
+
+    font-size:48px;
+
+    margin-bottom:25px;
+
+    white-space:nowrap;
+
+}
+
+
+
+.overlay h2
+{
+
+    font-size:34px;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    line-height:1.3;
+
+    white-space:nowrap;
+
+}
+
+
+
+.overlay p
+{
+
+    font-size:22px;
+
+    line-height:1.7;
+
+    margin-bottom:25px;
+
+}
+
+
+.features
+{
+    width:65%;
+
+    margin:25px auto;
+
+    text-align:left;
+
+}
+
+.features p
+{
+
+    font-size:24px;
+
+    margin:15px 0;
+
+    white-space:nowrap;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.overlay button
+{
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#18B8FF;
+
+    color:white;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    margin-top:20px;
+
+}
+
+.built
+{
+    margin-top:30px;
+
+    text-align:center;
+
+}
+
+.built p
+{
+    font-size:18px;
+
+    margin:6px 0;
+}
+
+.back-btn
+{
+
+    position:absolute;
+
+    top:20px;
+    
+    left:20px;
+
+    background:#1565C0;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:12px 20px;
+
+    border-radius:8px;
+
+    font-size:18px;
+
+    font-weight:bold;
+    
+    transition:0.3s;
+}
+
+.back-btn:hover{
+    background:#0D47A1;
+}
