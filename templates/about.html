@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>About - AI Travel Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Paste your About content here -->
+
+    <h1>About AI Travel Planner</h1>
+
+    <div class="line"></div>
+
+    <p>
+        AI Travel Planner is an intelligent web application that helps users
+        plan their trips quickly and efficiently. By entering the destination,
+        number of travel days, budget, and number of travellers, the system
+        generates a personalized travel plan using Artificial Intelligence.
+    </p>
+
+    <br>
+
+    <h2>🌍 Why AI Travel Planner?</h2>
+
+    <p>
+        Planning a trip manually can be time-consuming and confusing. AI Travel
+        Planner simplifies this process by providing intelligent recommendations
+        based on the user's preferences. It helps users save time, reduce planning
+        effort, and create a well-organized travel schedule.
+    </p>
+
+    <br>
+
+    <h2>✨ Key Features</h2>
+
+    <ul>
+        <li>🤖 AI-powered travel recommendations</li>
+        <li>🏨 Smart hotel selection</li>
+        <li>🗓 Personalized day-wise itinerary</li>
+        <li>💰 Budget estimation and management</li>
+        <li>📍 Destination-based travel planning</li>
+        <li>👨‍👩‍👧 Suitable for solo, family, and group trips</li>
+        <li>⚡ Fast and user-friendly interface</li>
+        <li>📄 Well-structured travel plan generation</li>
+    </ul>
+
+    <br>
+
+    <h2>⚙️ How It Works</h2>
+
+    <p>
+        1. The user enters the destination, number of travel days, budget, and number of travellers.<br>
+        2. Flask receives the user input and sends it to the AI workflow.<br>
+        3. The recommendation system and Large Language Model (LLM) process the information.<br>
+        4. The system generates hotel recommendations, a personalized itinerary, and an estimated budget.<br>
+        5. The complete travel plan is displayed to the user.
+    </p>
+
+    <br>
+
+    <h2>🛠 Technologies Used</h2>
+
+    <p>
+        <strong>Frontend:</strong> HTML5, CSS3<br>
+        <strong>Backend:</strong> Python, Flask<br>
+        <strong>Artificial Intelligence:</strong> Large Language Model (LLM)<br>
+        <strong>Machine Learning:</strong> Recommendation System<br>
+        <strong>Data Processing:</strong> Pandas<br>
+        <strong>Workflow:</strong> LangGraph
+    </p>
+
+    <br>
+
+    <h2>🎯 Project Objective</h2>
+
+    <p>
+        The objective of AI Travel Planner is to provide users with a smart,
+        personalized, and budget-friendly travel planning experience.
+    </p>
+
+    <br>
+
+    <h2>💡 Conclusion</h2>
+
+    <p>
+        AI Travel Planner combines Artificial Intelligence, Machine Learning,
+        and modern web technologies to deliver an efficient travel planning solution.
+    </p>
+
+    <br>
+
+    <a href="{{ url_for('home') }}">
+        <button type="button">🏠 Back to Home</button>
+    </a>
+
+</div>
+
+</body>
+</html>

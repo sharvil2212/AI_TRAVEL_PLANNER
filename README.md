@@ -65,8 +65,8 @@ AI_TRAVEL_PLANNER
 ├── templates
 │   ├── home.html
 │   ├── index.html
-│   └── result.html
-│
+│   ├── result.html
+│   └── about.html
 ├── app.py
 ├── graph.py
 ├── nodes.py
